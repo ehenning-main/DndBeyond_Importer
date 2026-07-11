@@ -1,0 +1,6 @@
+{
+  "name": "D&D Beyond Character Importer",
+  "description": "Automatically import character stats, spells, and inventory items from public D&D Beyond sheets, and view or verify their details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
